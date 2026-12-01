@@ -2432,6 +2432,30 @@ const DASHBOARD_DATA = {
         "EMA Rem": 2.0,
         "COMBO Rem": 1.0,
         "ULTRA Rem": 1.0
+      },
+      {
+        "Month": "2026-09",
+        "Ex_Ante_Sharpe": 1.403,
+        "Port_Beta": 0.957,
+        "Stock_Count": 11,
+        "Base Add": 1,
+        "Base Rem": 2
+      },
+      {
+        "Month": "2026-10",
+        "Ex_Ante_Sharpe": 1.397,
+        "Port_Beta": 0.956,
+        "Stock_Count": 11,
+        "Base Add": 0,
+        "Base Rem": 0
+      },
+      {
+        "Month": "2026-11",
+        "Ex_Ante_Sharpe": 1.536,
+        "Port_Beta": 0.911,
+        "Stock_Count": 11,
+        "Base Add": 1,
+        "Base Rem": 1
       }
     ],
     "heatmaps": {
@@ -7853,6 +7877,30 @@ const DASHBOARD_DATA = {
         "EMA Rem": 1.0,
         "COMBO Rem": 1.0,
         "ULTRA Rem": 1.0
+      },
+      {
+        "Month": "2026-09",
+        "Ex_Ante_Sharpe": 4.142,
+        "Port_Beta": 0.72,
+        "Stock_Count": 27,
+        "Base Add": 11,
+        "Base Rem": 9
+      },
+      {
+        "Month": "2026-10",
+        "Ex_Ante_Sharpe": 3.321,
+        "Port_Beta": 0.871,
+        "Stock_Count": 20,
+        "Base Add": 1,
+        "Base Rem": 8
+      },
+      {
+        "Month": "2026-11",
+        "Ex_Ante_Sharpe": 3.654,
+        "Port_Beta": 0.816,
+        "Stock_Count": 24,
+        "Base Add": 5,
+        "Base Rem": 1
       }
     ],
     "heatmaps": {
@@ -13989,6 +14037,30 @@ const DASHBOARD_DATA = {
         "EMA Rem": 0.0,
         "COMBO Rem": 0.0,
         "ULTRA Rem": 0.0
+      },
+      {
+        "Month": "2026-09",
+        "Ex_Ante_Sharpe": 5.279,
+        "Port_Beta": 0.793,
+        "Stock_Count": 33,
+        "Base Add": 11,
+        "Base Rem": 10
+      },
+      {
+        "Month": "2026-10",
+        "Ex_Ante_Sharpe": 4.149,
+        "Port_Beta": 0.858,
+        "Stock_Count": 26,
+        "Base Add": 3,
+        "Base Rem": 10
+      },
+      {
+        "Month": "2026-11",
+        "Ex_Ante_Sharpe": 4.104,
+        "Port_Beta": 0.643,
+        "Stock_Count": 30,
+        "Base Add": 6,
+        "Base Rem": 2
       }
     ],
     "heatmaps": {
@@ -18961,5 +19033,5 @@ const DASHBOARD_DATA = {
     "ICICILIFE": "Financial Services",
     "HEGRAPHITE": "Capital Goods"
   },
-  "last_update": "2026-12-01 10:13:26 IST"
+  "last_update": "2026-12-01 10:35:41 IST"
 };
