@@ -4801,7 +4801,7 @@ const DASHBOARD_DATA = {
         "qty": 246,
         "prev_qty": 284,
         "ltp": 4052.600098,
-        "change_pct": 2.73,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 3945.0,
         "date": "2026-11-30 00:00:00"
@@ -4818,7 +4818,7 @@ const DASHBOARD_DATA = {
         "qty": 2435,
         "prev_qty": 2703,
         "ltp": 410.649994,
-        "change_pct": -0.19,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 411.450012,
         "date": "2026-11-30 00:00:00"
@@ -4835,7 +4835,7 @@ const DASHBOARD_DATA = {
         "qty": 2557,
         "prev_qty": 2570,
         "ltp": 390.950012,
-        "change_pct": 0.54,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 388.850006,
         "date": "2026-11-30 00:00:00"
@@ -4852,7 +4852,7 @@ const DASHBOARD_DATA = {
         "qty": 465,
         "prev_qty": 506,
         "ltp": 2146.300049,
-        "change_pct": 3.79,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 2067.899902,
         "date": "2026-11-30 00:00:00"
@@ -4869,7 +4869,7 @@ const DASHBOARD_DATA = {
         "qty": 94,
         "prev_qty": 0,
         "ltp": 10550.0,
-        "change_pct": 0.62,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 10485.0,
         "date": "2026-11-30 00:00:00"
@@ -4886,7 +4886,7 @@ const DASHBOARD_DATA = {
         "qty": 285,
         "prev_qty": 352,
         "ltp": 3500.0,
-        "change_pct": 1.45,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 3450.0,
         "date": "2026-11-30 00:00:00"
@@ -4903,7 +4903,7 @@ const DASHBOARD_DATA = {
         "qty": 123,
         "prev_qty": 138,
         "ltp": 8070.0,
-        "change_pct": 0.83,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 8003.5,
         "date": "2026-11-30 00:00:00"
@@ -4920,7 +4920,7 @@ const DASHBOARD_DATA = {
         "qty": 2981,
         "prev_qty": 3162,
         "ltp": 335.350006,
-        "change_pct": 4.88,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 319.75,
         "date": "2026-11-30 00:00:00"
@@ -4937,7 +4937,7 @@ const DASHBOARD_DATA = {
         "qty": 908,
         "prev_qty": 869,
         "ltp": 939.400024,
-        "change_pct": 1.72,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 923.5,
         "date": "2026-11-30 00:00:00"
@@ -4954,7 +4954,7 @@ const DASHBOARD_DATA = {
         "qty": 3344,
         "prev_qty": 1568,
         "ltp": 223.399994,
-        "change_pct": -0.41,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 224.309998,
         "date": "2026-11-30 00:00:00"
@@ -4971,7 +4971,7 @@ const DASHBOARD_DATA = {
         "qty": 1046,
         "prev_qty": 2909,
         "ltp": 381.799988,
-        "change_pct": 5.18,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 363.0,
         "date": "2026-11-30 00:00:00"
@@ -5411,9 +5411,9 @@ const DASHBOARD_DATA = {
     },
     "total_months": 83,
     "live_performance": {
-      "portfolio_ret": 1.79,
-      "benchmark_ret": 2.12,
-      "alpha": -0.33,
+      "portfolio_ret": 0.0,
+      "benchmark_ret": 0.0,
+      "alpha": 0.0,
       "portfolio_mtd": 0.0,
       "benchmark_mtd": 0.0,
       "alpha_mtd": 0.0,
@@ -10222,7 +10222,7 @@ const DASHBOARD_DATA = {
         "qty": 1362,
         "prev_qty": 1474,
         "ltp": 734.150024,
-        "change_pct": 2.2,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 718.349976,
         "date": "2026-11-30 00:00:00"
@@ -10239,7 +10239,7 @@ const DASHBOARD_DATA = {
         "qty": 499,
         "prev_qty": 569,
         "ltp": 2002.800049,
-        "change_pct": 6.06,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1888.400024,
         "date": "2026-11-30 00:00:00"
@@ -10256,7 +10256,7 @@ const DASHBOARD_DATA = {
         "qty": 4063,
         "prev_qty": 4844,
         "ltp": 246.080002,
-        "change_pct": 2.09,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 241.039993,
         "date": "2026-11-30 00:00:00"
@@ -10273,7 +10273,7 @@ const DASHBOARD_DATA = {
         "qty": 535,
         "prev_qty": 608,
         "ltp": 1866.699951,
-        "change_pct": -0.14,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1869.300049,
         "date": "2026-11-30 00:00:00"
@@ -10290,7 +10290,7 @@ const DASHBOARD_DATA = {
         "qty": 231,
         "prev_qty": 262,
         "ltp": 4312.0,
-        "change_pct": 0.11,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 4307.200195,
         "date": "2026-11-30 00:00:00"
@@ -10307,7 +10307,7 @@ const DASHBOARD_DATA = {
         "qty": 1977,
         "prev_qty": 2439,
         "ltp": 419.950012,
-        "change_pct": 7.82,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 389.5,
         "date": "2026-11-30 00:00:00"
@@ -10324,7 +10324,7 @@ const DASHBOARD_DATA = {
         "qty": 408,
         "prev_qty": 615,
         "ltp": 1827.599976,
-        "change_pct": 1.19,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1806.099976,
         "date": "2026-11-30 00:00:00"
@@ -10341,7 +10341,7 @@ const DASHBOARD_DATA = {
         "qty": 733,
         "prev_qty": 823,
         "ltp": 772.900024,
-        "change_pct": 0.32,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 770.450012,
         "date": "2026-11-30 00:00:00"
@@ -10358,7 +10358,7 @@ const DASHBOARD_DATA = {
         "qty": 37,
         "prev_qty": 25,
         "ltp": 14001.0,
-        "change_pct": -1.12,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 14160.0,
         "date": "2026-11-30 00:00:00"
@@ -10375,7 +10375,7 @@ const DASHBOARD_DATA = {
         "qty": 235,
         "prev_qty": 187,
         "ltp": 1610.900024,
-        "change_pct": 7.25,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1502.0,
         "date": "2026-11-30 00:00:00"
@@ -10392,7 +10392,7 @@ const DASHBOARD_DATA = {
         "qty": 177,
         "prev_qty": 276,
         "ltp": 1789.0,
-        "change_pct": 1.57,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1761.400024,
         "date": "2026-11-30 00:00:00"
@@ -10409,7 +10409,7 @@ const DASHBOARD_DATA = {
         "qty": 477,
         "prev_qty": 508,
         "ltp": 651.75,
-        "change_pct": 5.52,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 617.650024,
         "date": "2026-11-30 00:00:00"
@@ -10426,7 +10426,7 @@ const DASHBOARD_DATA = {
         "qty": 230,
         "prev_qty": 0,
         "ltp": 1304.800049,
-        "change_pct": 4.27,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1251.400024,
         "date": "2026-11-30 00:00:00"
@@ -10443,7 +10443,7 @@ const DASHBOARD_DATA = {
         "qty": 205,
         "prev_qty": 87,
         "ltp": 1316.0,
-        "change_pct": -2.7,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1352.5,
         "date": "2026-11-30 00:00:00"
@@ -10460,7 +10460,7 @@ const DASHBOARD_DATA = {
         "qty": 871,
         "prev_qty": 662,
         "ltp": 298.950012,
-        "change_pct": 2.56,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 291.5,
         "date": "2026-11-30 00:00:00"
@@ -10477,7 +10477,7 @@ const DASHBOARD_DATA = {
         "qty": 235,
         "prev_qty": 0,
         "ltp": 449.100006,
-        "change_pct": 3.61,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 433.450012,
         "date": "2026-11-30 00:00:00"
@@ -10494,7 +10494,7 @@ const DASHBOARD_DATA = {
         "qty": 20,
         "prev_qty": 74,
         "ltp": 4613.899902,
-        "change_pct": 1.93,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 4526.5,
         "date": "2026-11-30 00:00:00"
@@ -10511,7 +10511,7 @@ const DASHBOARD_DATA = {
         "qty": 253,
         "prev_qty": 0,
         "ltp": 351.5,
-        "change_pct": -5.28,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 371.100006,
         "date": "2026-11-30 00:00:00"
@@ -10528,7 +10528,7 @@ const DASHBOARD_DATA = {
         "qty": 233,
         "prev_qty": 0,
         "ltp": 226.25,
-        "change_pct": -4.8,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 237.649994,
         "date": "2026-11-30 00:00:00"
@@ -10545,7 +10545,7 @@ const DASHBOARD_DATA = {
         "qty": 10,
         "prev_qty": 54,
         "ltp": 4052.600098,
-        "change_pct": 2.73,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 3945.0,
         "date": "2026-11-30 00:00:00"
@@ -10562,7 +10562,7 @@ const DASHBOARD_DATA = {
         "qty": 18,
         "prev_qty": 79,
         "ltp": 2319.800049,
-        "change_pct": 0.78,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 2301.899902,
         "date": "2026-11-30 00:00:00"
@@ -10579,7 +10579,7 @@ const DASHBOARD_DATA = {
         "qty": 6,
         "prev_qty": 0,
         "ltp": 3786.100098,
-        "change_pct": -4.04,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 3945.300049,
         "date": "2026-11-30 00:00:00"
@@ -10596,7 +10596,7 @@ const DASHBOARD_DATA = {
         "qty": 46,
         "prev_qty": 19,
         "ltp": 433.799988,
-        "change_pct": 1.75,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 426.350006,
         "date": "2026-11-30 00:00:00"
@@ -10613,7 +10613,7 @@ const DASHBOARD_DATA = {
         "qty": 34,
         "prev_qty": 105,
         "ltp": 569.0,
-        "change_pct": -0.35,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 571.0,
         "date": "2026-11-30 00:00:00"
@@ -11547,9 +11547,9 @@ const DASHBOARD_DATA = {
     },
     "total_months": 83,
     "live_performance": {
-      "portfolio_ret": 2.34,
-      "benchmark_ret": 1.84,
-      "alpha": 0.5,
+      "portfolio_ret": 0.0,
+      "benchmark_ret": 0.0,
+      "alpha": 0.0,
       "portfolio_mtd": 0.0,
       "benchmark_mtd": 0.0,
       "alpha_mtd": 0.0,
@@ -16358,7 +16358,7 @@ const DASHBOARD_DATA = {
         "qty": 597,
         "prev_qty": 647,
         "ltp": 1673.800049,
-        "change_pct": 3.47,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1617.699951,
         "date": "2026-11-30 00:00:00"
@@ -16375,7 +16375,7 @@ const DASHBOARD_DATA = {
         "qty": 1264,
         "prev_qty": 1474,
         "ltp": 734.150024,
-        "change_pct": 2.2,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 718.349976,
         "date": "2026-11-30 00:00:00"
@@ -16392,7 +16392,7 @@ const DASHBOARD_DATA = {
         "qty": 1111,
         "prev_qty": 0,
         "ltp": 758.75,
-        "change_pct": 2.95,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 737.0,
         "date": "2026-11-30 00:00:00"
@@ -16409,7 +16409,7 @@ const DASHBOARD_DATA = {
         "qty": 249,
         "prev_qty": 313,
         "ltp": 3361.5,
-        "change_pct": 3.19,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 3257.600098,
         "date": "2026-11-30 00:00:00"
@@ -16426,7 +16426,7 @@ const DASHBOARD_DATA = {
         "qty": 164,
         "prev_qty": 230,
         "ltp": 4312.0,
-        "change_pct": 0.11,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 4307.200195,
         "date": "2026-11-30 00:00:00"
@@ -16443,7 +16443,7 @@ const DASHBOARD_DATA = {
         "qty": 353,
         "prev_qty": 501,
         "ltp": 2002.800049,
-        "change_pct": 6.06,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1888.400024,
         "date": "2026-11-30 00:00:00"
@@ -16460,7 +16460,7 @@ const DASHBOARD_DATA = {
         "qty": 748,
         "prev_qty": 720,
         "ltp": 882.150024,
-        "change_pct": -3.39,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 913.150024,
         "date": "2026-11-30 00:00:00"
@@ -16477,7 +16477,7 @@ const DASHBOARD_DATA = {
         "qty": 1828,
         "prev_qty": 586,
         "ltp": 310.75,
-        "change_pct": -0.7,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 312.950012,
         "date": "2026-11-30 00:00:00"
@@ -16494,7 +16494,7 @@ const DASHBOARD_DATA = {
         "qty": 822,
         "prev_qty": 1230,
         "ltp": 571.75,
-        "change_pct": 4.99,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 544.549988,
         "date": "2026-11-30 00:00:00"
@@ -16511,7 +16511,7 @@ const DASHBOARD_DATA = {
         "qty": 1319,
         "prev_qty": 0,
         "ltp": 334.450012,
-        "change_pct": 0.42,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 333.049988,
         "date": "2026-11-30 00:00:00"
@@ -16528,7 +16528,7 @@ const DASHBOARD_DATA = {
         "qty": 1704,
         "prev_qty": 4140,
         "ltp": 246.080002,
-        "change_pct": 2.09,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 241.039993,
         "date": "2026-11-30 00:00:00"
@@ -16545,7 +16545,7 @@ const DASHBOARD_DATA = {
         "qty": 185,
         "prev_qty": 199,
         "ltp": 1866.699951,
-        "change_pct": -0.14,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1869.300049,
         "date": "2026-11-30 00:00:00"
@@ -16562,7 +16562,7 @@ const DASHBOARD_DATA = {
         "qty": 708,
         "prev_qty": 1412,
         "ltp": 419.950012,
-        "change_pct": 7.82,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 389.5,
         "date": "2026-11-30 00:00:00"
@@ -16579,7 +16579,7 @@ const DASHBOARD_DATA = {
         "qty": 541,
         "prev_qty": 649,
         "ltp": 493.529999,
-        "change_pct": -0.81,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 497.540009,
         "date": "2026-11-30 00:00:00"
@@ -16596,7 +16596,7 @@ const DASHBOARD_DATA = {
         "qty": 242,
         "prev_qty": 60,
         "ltp": 922.549988,
-        "change_pct": -0.12,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 923.700012,
         "date": "2026-11-30 00:00:00"
@@ -16613,7 +16613,7 @@ const DASHBOARD_DATA = {
         "qty": 251,
         "prev_qty": 332,
         "ltp": 872.400024,
-        "change_pct": 4.04,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 838.5,
         "date": "2026-11-30 00:00:00"
@@ -16630,7 +16630,7 @@ const DASHBOARD_DATA = {
         "qty": 131,
         "prev_qty": 56,
         "ltp": 1452.599976,
-        "change_pct": -1.51,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1474.900024,
         "date": "2026-11-30 00:00:00"
@@ -16647,7 +16647,7 @@ const DASHBOARD_DATA = {
         "qty": 317,
         "prev_qty": 0,
         "ltp": 531.400024,
-        "change_pct": 1.93,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 521.349976,
         "date": "2026-11-30 00:00:00"
@@ -16664,7 +16664,7 @@ const DASHBOARD_DATA = {
         "qty": 27,
         "prev_qty": 22,
         "ltp": 4696.0,
-        "change_pct": -1.69,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 4776.799805,
         "date": "2026-11-30 00:00:00"
@@ -16681,7 +16681,7 @@ const DASHBOARD_DATA = {
         "qty": 26,
         "prev_qty": 57,
         "ltp": 3425.800049,
-        "change_pct": 2.25,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 3350.5,
         "date": "2026-11-30 00:00:00"
@@ -16698,7 +16698,7 @@ const DASHBOARD_DATA = {
         "qty": 6,
         "prev_qty": 4,
         "ltp": 14001.0,
-        "change_pct": -1.12,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 14160.0,
         "date": "2026-11-30 00:00:00"
@@ -16715,7 +16715,7 @@ const DASHBOARD_DATA = {
         "qty": 225,
         "prev_qty": 315,
         "ltp": 332.299988,
-        "change_pct": 1.75,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 326.600006,
         "date": "2026-11-30 00:00:00"
@@ -16732,7 +16732,7 @@ const DASHBOARD_DATA = {
         "qty": 205,
         "prev_qty": 174,
         "ltp": 355.649994,
-        "change_pct": -2.01,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 362.950012,
         "date": "2026-11-30 00:00:00"
@@ -16749,7 +16749,7 @@ const DASHBOARD_DATA = {
         "qty": 48,
         "prev_qty": 0,
         "ltp": 1111.599976,
-        "change_pct": 1.33,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1097.0,
         "date": "2026-11-30 00:00:00"
@@ -16766,7 +16766,7 @@ const DASHBOARD_DATA = {
         "qty": 38,
         "prev_qty": 0,
         "ltp": 1316.0,
-        "change_pct": -2.7,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1352.5,
         "date": "2026-11-30 00:00:00"
@@ -16783,7 +16783,7 @@ const DASHBOARD_DATA = {
         "qty": 27,
         "prev_qty": 31,
         "ltp": 1610.900024,
-        "change_pct": 7.25,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1502.0,
         "date": "2026-11-30 00:00:00"
@@ -16800,7 +16800,7 @@ const DASHBOARD_DATA = {
         "qty": 20,
         "prev_qty": 143,
         "ltp": 1789.0,
-        "change_pct": 1.57,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 1761.400024,
         "date": "2026-11-30 00:00:00"
@@ -16817,7 +16817,7 @@ const DASHBOARD_DATA = {
         "qty": 106,
         "prev_qty": 101,
         "ltp": 298.950012,
-        "change_pct": 2.56,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 291.5,
         "date": "2026-11-30 00:00:00"
@@ -16834,7 +16834,7 @@ const DASHBOARD_DATA = {
         "qty": 16,
         "prev_qty": 0,
         "ltp": 971.0,
-        "change_pct": -0.85,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 979.299988,
         "date": "2026-11-30 00:00:00"
@@ -16851,7 +16851,7 @@ const DASHBOARD_DATA = {
         "qty": 4,
         "prev_qty": 82,
         "ltp": 523.650024,
-        "change_pct": 4.99,
+        "change_pct": 0,
         "mtd_change_pct": 0.0,
         "prev_close": 498.75,
         "date": "2026-11-30 00:00:00"
@@ -18127,9 +18127,9 @@ const DASHBOARD_DATA = {
     },
     "total_months": 83,
     "live_performance": {
-      "portfolio_ret": 1.9,
-      "benchmark_ret": 1.84,
-      "alpha": 0.06,
+      "portfolio_ret": 0.0,
+      "benchmark_ret": 0.0,
+      "alpha": 0.0,
       "portfolio_mtd": 0.0,
       "benchmark_mtd": 0.0,
       "alpha_mtd": 0.0,
@@ -18961,5 +18961,5 @@ const DASHBOARD_DATA = {
     "ICICILIFE": "Financial Services",
     "HEGRAPHITE": "Capital Goods"
   },
-  "last_update": "2026-12-01 09:20:23 IST"
+  "last_update": "2026-12-01 09:36:34 IST"
 };
