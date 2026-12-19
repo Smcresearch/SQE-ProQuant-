@@ -19033,5 +19033,5 @@ const DASHBOARD_DATA = {
     "ICICILIFE": "Financial Services",
     "HEGRAPHITE": "Capital Goods"
   },
-  "last_update": "2026-12-18 18:36:54 IST"
+  "last_update": "2026-12-19 18:34:03 IST"
 };
