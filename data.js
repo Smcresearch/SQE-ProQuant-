@@ -18837,5 +18837,5 @@ const DASHBOARD_DATA = {
     "GUJENERGY": "Oil Gas & Consumable Fuels",
     "MILKYMIST": "Fast Moving Consumer Goods"
   },
-  "last_update": "2026-12-31 19:10:32 IST"
+  "last_update": "2027-01-01 09:28:11 IST"
 };
